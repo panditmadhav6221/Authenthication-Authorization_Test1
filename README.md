@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Authentication and Authorization Exercise
 
 Choose **one** backend:
@@ -190,3 +191,6 @@ git push -u origin main
 ```
 
 Only commit the stack you chose. Open the **Actions** tab to see which route job passed or failed.
+=======
+# Authenthication-Authorization_Test1
+>>>>>>> 0c10e4769f3889005471071fd97be0b843333604
